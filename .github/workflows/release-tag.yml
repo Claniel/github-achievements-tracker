@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Point vN at this release so `uses: Claniel/github-achievements-tracker@vN` gets it
+      - name: Point the major tag (v1) at this release
         env:
           TAG: ${{ github.event.release.tag_name }}
         run: |

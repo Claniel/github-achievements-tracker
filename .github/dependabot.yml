@@ -8,3 +8,6 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # Must match the mcr.microsoft.com/playwright image used in CI, so both move together by hand.
+      - dependency-name: "@playwright/test"
