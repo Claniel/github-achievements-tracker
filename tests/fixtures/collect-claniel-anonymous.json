@@ -326,14 +326,14 @@
     "incomplete_results": false,
     "items": [
      {
-      "sha": "ff9370144e8bbeea20dc61dad02d812161ae1154",
-      "html_url": "https://github.com/friend-of-claniel/new-year-countdown/commit/ff9370144e8bbeea20dc61dad02d812161ae1154",
+      "sha": "0f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c",
+      "html_url": "https://github.com/friend-of-claniel/new-year-countdown/commit/0f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c",
       "commit": {
        "message": "Add New Year countdown page\n\nAdd index.html with a live countdown (days, hours, minutes, seconds)\nto January 1 and describe the page in the README.\n\nCo-authored-by: Claniel <63687337+Claniel@users.noreply.github.com>",
        "author": {
         "date": "2026-12-21T19:18:06.000+02:00",
         "name": "friend-of-claniel",
-        "email": "tsvetelinrt@gmail.com"
+        "email": "friend@example.com"
        }
       },
       "author": null,
@@ -371,7 +371,7 @@
   },
   {
    "method": "GET",
-   "url": "https://api.github.com/repos/friend-of-claniel/new-year-countdown/commits/ff9370144e8bbeea20dc61dad02d812161ae1154/pulls",
+   "url": "https://api.github.com/repos/friend-of-claniel/new-year-countdown/commits/0f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c/pulls",
    "status": 200,
    "headers": {
     "x-ratelimit-resource": "core",
@@ -416,7 +416,7 @@
      "head": {
       "label": "friend-of-claniel:countdown",
       "ref": "countdown",
-      "sha": "ff9370144e8bbeea20dc61dad02d812161ae1154",
+      "sha": "0f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c",
       "user": {
        "login": "friend-of-claniel",
        "id": 125601948,
