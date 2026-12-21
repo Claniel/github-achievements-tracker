@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions about achievements
+    url: https://github.com/Claniel/github-achievements-tracker/discussions/categories/q-a
+    about: Ask how a badge works or how to read a result.
+  - name: Try the checker first
+    url: https://claniel.github.io/github-achievements-tracker/#checker
+    about: Paste your pull request to see which condition failed.

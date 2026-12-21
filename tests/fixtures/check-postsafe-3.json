@@ -1,0 +1,762 @@
+{
+ "recordedAt": "2026-12-21",
+ "calls": [
+  {
+   "method": "GET",
+   "url": "https://api.github.com/users/Claniel",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "35",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "login": "Claniel",
+    "id": 63687337,
+    "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Claniel",
+    "html_url": "https://github.com/Claniel",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false,
+    "name": null,
+    "email": null,
+    "hireable": null,
+    "public_repos": 28,
+    "public_gists": 0,
+    "followers": 7,
+    "following": 8,
+    "created_at": "2020-04-15T01:04:53Z",
+    "updated_at": "2026-12-21T12:23:38Z"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/Claniel/PostSafe/pulls/3",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "34",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "url": "https://api.github.com/repos/Claniel/PostSafe/pulls/3",
+    "id": 5923518114,
+    "node_id": "PR_kwDOWZVAUs8AAAABYRG2og",
+    "html_url": "https://github.com/Claniel/PostSafe/pull/3",
+    "number": 3,
+    "state": "closed",
+    "locked": false,
+    "title": "Add a Sponsor button",
+    "user": {
+     "login": "Claniel",
+     "id": 63687337,
+     "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/Claniel",
+     "html_url": "https://github.com/Claniel",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "labels": [],
+    "milestone": null,
+    "active_lock_reason": null,
+    "created_at": "2026-12-19T12:59:48Z",
+    "updated_at": "2026-12-19T13:03:47Z",
+    "closed_at": "2026-12-19T13:03:45Z",
+    "merged_at": "2026-12-19T13:03:45Z",
+    "merge_commit_sha": "af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+    "assignee": null,
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "head": {
+     "label": "Claniel:sponsor-button",
+     "ref": "sponsor-button",
+     "repo": {
+      "id": 1502953554,
+      "node_id": "R_kgDOWZVAUg",
+      "name": "PostSafe",
+      "full_name": "Claniel/PostSafe",
+      "owner": {
+       "login": "Claniel",
+       "id": 63687337,
+       "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+       "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+       "gravatar_id": "",
+       "url": "https://api.github.com/users/Claniel",
+       "html_url": "https://github.com/Claniel",
+       "type": "User",
+       "user_view_type": "public",
+       "site_admin": false
+      },
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "visibility": "public",
+      "is_template": false,
+      "topics": [
+       "browser-extension",
+       "exif",
+       "face-blur",
+       "gps",
+       "javascript",
+       "metadata-removal",
+       "no-tracking",
+       "ocr",
+       "offline-first",
+       "osint",
+       "photo-privacy",
+       "privacy",
+       "pwa",
+       "tensorflowjs",
+       "tesseract"
+      ],
+      "forks_count": 0,
+      "forks": 0,
+      "stargazers_count": 2,
+      "watchers_count": 2,
+      "watchers": 2,
+      "open_issues_count": 0,
+      "open_issues": 0,
+      "size": 14032,
+      "default_branch": "main",
+      "has_issues": true,
+      "has_projects": true,
+      "has_wiki": true,
+      "has_pages": true,
+      "has_downloads": false,
+      "has_discussions": false,
+      "has_pull_requests": true,
+      "pushed_at": "2026-12-19T13:03:46Z",
+      "created_at": "2026-12-19T06:56:36Z",
+      "updated_at": "2026-12-20T03:02:35Z",
+      "allow_forking": true,
+      "web_commit_signoff_required": false,
+      "pull_request_creation_policy": "all",
+      "license": {
+       "key": "other",
+       "name": "Other",
+       "url": null,
+       "spdx_id": "NOASSERTION",
+       "node_id": "MDc6TGljZW5zZTA="
+      },
+      "url": "https://api.github.com/repos/Claniel/PostSafe",
+      "html_url": "https://github.com/Claniel/PostSafe"
+     },
+     "sha": "dbaef5be39921f7be3df7c9a5db6ed3c53802587",
+     "user": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     }
+    },
+    "base": {
+     "label": "Claniel:main",
+     "ref": "main",
+     "repo": {
+      "id": 1502953554,
+      "node_id": "R_kgDOWZVAUg",
+      "name": "PostSafe",
+      "full_name": "Claniel/PostSafe",
+      "owner": {
+       "login": "Claniel",
+       "id": 63687337,
+       "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+       "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+       "gravatar_id": "",
+       "url": "https://api.github.com/users/Claniel",
+       "html_url": "https://github.com/Claniel",
+       "type": "User",
+       "user_view_type": "public",
+       "site_admin": false
+      },
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "visibility": "public",
+      "is_template": false,
+      "topics": [
+       "browser-extension",
+       "exif",
+       "face-blur",
+       "gps",
+       "javascript",
+       "metadata-removal",
+       "no-tracking",
+       "ocr",
+       "offline-first",
+       "osint",
+       "photo-privacy",
+       "privacy",
+       "pwa",
+       "tensorflowjs",
+       "tesseract"
+      ],
+      "forks_count": 0,
+      "forks": 0,
+      "stargazers_count": 2,
+      "watchers_count": 2,
+      "watchers": 2,
+      "open_issues_count": 0,
+      "open_issues": 0,
+      "size": 14032,
+      "default_branch": "main",
+      "has_issues": true,
+      "has_projects": true,
+      "has_wiki": true,
+      "has_pages": true,
+      "has_downloads": false,
+      "has_discussions": false,
+      "has_pull_requests": true,
+      "pushed_at": "2026-12-19T13:03:46Z",
+      "created_at": "2026-12-19T06:56:36Z",
+      "updated_at": "2026-12-20T03:02:35Z",
+      "allow_forking": true,
+      "web_commit_signoff_required": false,
+      "pull_request_creation_policy": "all",
+      "license": {
+       "key": "other",
+       "name": "Other",
+       "url": null,
+       "spdx_id": "NOASSERTION",
+       "node_id": "MDc6TGljZW5zZTA="
+      },
+      "url": "https://api.github.com/repos/Claniel/PostSafe",
+      "html_url": "https://github.com/Claniel/PostSafe"
+     },
+     "sha": "35858e8c1f934f4d4d70f26ee0aa9ed11d567d36",
+     "user": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     }
+    },
+    "author_association": "OWNER",
+    "auto_merge": null,
+    "draft": false,
+    "merged": true,
+    "mergeable": null,
+    "rebaseable": null,
+    "mergeable_state": "unknown",
+    "merged_by": {
+     "login": "Claniel",
+     "id": 63687337,
+     "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/Claniel",
+     "html_url": "https://github.com/Claniel",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "comments": 0,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 1,
+    "additions": 6,
+    "deletions": 2,
+    "changed_files": 4
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/Claniel/PostSafe/pulls/3/commits?per_page=100",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "33",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": [
+    {
+     "sha": "dbaef5be39921f7be3df7c9a5db6ed3c53802587",
+     "node_id": "C_kwDOWZVAUtoAKGRiYWVmNWJlMzk5MjFmN2JlM2RmN2M5YTVkYjZlZDNjNTM4MDI1ODc",
+     "commit": {
+      "author": {
+       "name": "Claniel",
+       "email": "Claniel@users.noreply.github.com",
+       "date": "2026-12-19T12:59:46Z"
+      },
+      "committer": {
+       "name": "Claniel",
+       "email": "Claniel@users.noreply.github.com",
+       "date": "2026-12-19T12:59:46Z"
+      },
+      "message": "Add a Sponsor button",
+      "tree": {
+       "sha": "6125583e282a36f2011f449206eff340c96fb4e2",
+       "url": "https://api.github.com/repos/Claniel/PostSafe/git/trees/6125583e282a36f2011f449206eff340c96fb4e2"
+      },
+      "url": "https://api.github.com/repos/Claniel/PostSafe/git/commits/dbaef5be39921f7be3df7c9a5db6ed3c53802587",
+      "comment_count": 0,
+      "verification": {
+       "verified": false,
+       "reason": "unsigned",
+       "signature": null,
+       "payload": null,
+       "verified_at": null
+      }
+     },
+     "url": "https://api.github.com/repos/Claniel/PostSafe/commits/dbaef5be39921f7be3df7c9a5db6ed3c53802587",
+     "html_url": "https://github.com/Claniel/PostSafe/commit/dbaef5be39921f7be3df7c9a5db6ed3c53802587",
+     "author": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     },
+     "committer": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     },
+     "parents": [
+      {
+       "sha": "35858e8c1f934f4d4d70f26ee0aa9ed11d567d36",
+       "url": "https://api.github.com/repos/Claniel/PostSafe/commits/35858e8c1f934f4d4d70f26ee0aa9ed11d567d36",
+       "html_url": "https://github.com/Claniel/PostSafe/commit/35858e8c1f934f4d4d70f26ee0aa9ed11d567d36"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/Claniel/PostSafe/commits/af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "32",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "sha": "af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+    "node_id": "C_kwDOWZVAUtoAKGFmMzFhNjhkOTVjNjBhMjVjOTdkYzExZDE2MWM3NjRiMWUwYWI2YzA",
+    "commit": {
+     "author": {
+      "name": "Claniel",
+      "email": "63687337+Claniel@users.noreply.github.com",
+      "date": "2026-12-19T13:03:45Z"
+     },
+     "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-12-19T13:03:45Z"
+     },
+     "message": "Add a Sponsor button (#3)\n\nCo-authored-by: Claniel <Claniel@users.noreply.github.com>",
+     "tree": {
+      "sha": "6125583e282a36f2011f449206eff340c96fb4e2",
+      "url": "https://api.github.com/repos/Claniel/PostSafe/git/trees/6125583e282a36f2011f449206eff340c96fb4e2"
+     },
+     "url": "https://api.github.com/repos/Claniel/PostSafe/git/commits/af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+     "comment_count": 0,
+     "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJoCxCRC1aQ7uu5UhlAAAnZYQAIWgXFuZGYn2yjDIkWsNFcl1\nNMsfszDZa/AWHlB73Rixcb45+cqAJr6ilzWT/nfUtWa3lOwjFpAmjVRTIq3ALEDa\n4pN9r0RijuArywtXwrSgzPi8Jw4Lkv3nSMafSdL7Id2xdEz8S8YZ6j7MDbNdtKig\nav41pJT4599Yqz5Es8Jd5H0bRhId04HuP+fVG/PJ0XbNm4ocUVSYZHOngAbgXKne\nT/datWQUP7e9ALD98QV+x/vAte6GDvckuYRKvuOU8P0KmpsLDF2taGrXLxZpS2UQ\nMY4UWq7dVFEcLcxaj4VRsc58vuzg/jyJfYqpWrgBVcchw14DxOCPd1zYEruQkD+n\nilUTyNigB4a9bcXRT/0k7mtUKSB30zFpJkINSPf6Bc9D0cRMlGvMM2VeFBhgptXF\nZ0Z/DHiEjBkTrtUzlNKgsIRZvVQFoE3KJVB3+qGxreatL59aW3fpuE3kLx6AF8YL\nasK5jEHQ9jT0fXN2RTnUvzPK05itsg4JICvMjzEdw4pmE+prJiJVYMcfJGxFJYQP\nmIXm/U3ZdEouEMsOpdlKTUHqYT6C2MzMBqY49OJb2UnKbjyXVrAVQAyQ21lN8f07\nMyAgKuawyvfDtpnHK5JR43gptT76xxfBtFB/TA8o/mhegZzL97OLJ5j7FbjtHPbC\nHMdjxwBcnZvCGXpAv9To\n=Zuqn\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 6125583e282a36f2011f449206eff340c96fb4e2\nparent 35858e8c1f934f4d4d70f26ee0aa9ed11d567d36\nauthor Claniel <63687337+Claniel@users.noreply.github.com> 1797685425 +0200\ncommitter GitHub <noreply@github.com> 1797685425 +0200\n\nAdd a Sponsor button (#3)\n\nCo-authored-by: Claniel <Claniel@users.noreply.github.com>",
+      "verified_at": "2026-12-19T13:03:45Z"
+     }
+    },
+    "url": "https://api.github.com/repos/Claniel/PostSafe/commits/af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+    "html_url": "https://github.com/Claniel/PostSafe/commit/af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+    "author": {
+     "login": "Claniel",
+     "id": 63687337,
+     "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/Claniel",
+     "html_url": "https://github.com/Claniel",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "committer": {
+     "login": "web-flow",
+     "id": 19864447,
+     "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/web-flow",
+     "html_url": "https://github.com/web-flow",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "parents": [
+     {
+      "sha": "35858e8c1f934f4d4d70f26ee0aa9ed11d567d36",
+      "url": "https://api.github.com/repos/Claniel/PostSafe/commits/35858e8c1f934f4d4d70f26ee0aa9ed11d567d36",
+      "html_url": "https://github.com/Claniel/PostSafe/commit/35858e8c1f934f4d4d70f26ee0aa9ed11d567d36"
+     }
+    ],
+    "stats": {
+     "total": 8,
+     "additions": 6,
+     "deletions": 2
+    }
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/Claniel/PostSafe/pulls/3/reviews?per_page=100",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "31",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": []
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/Claniel/PostSafe/issues/3/events?per_page=100",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "30",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": [
+    {
+     "id": 39949359641,
+     "node_id": "ME_lADOWZVAUs8AAAABqHvP9c8AAAAJTSraGQ",
+     "url": "https://api.github.com/repos/Claniel/PostSafe/issues/events/39949359641",
+     "actor": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     },
+     "event": "merged",
+     "commit_id": "af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+     "created_at": "2026-12-19T13:03:45Z",
+     "performed_via_github_app": null
+    },
+    {
+     "id": 39949359750,
+     "node_id": "CE_lADOWZVAUs8AAAABqHvP9c8AAAAJTSrahg",
+     "url": "https://api.github.com/repos/Claniel/PostSafe/issues/events/39949359750",
+     "actor": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     },
+     "event": "closed",
+     "commit_id": null,
+     "created_at": "2026-12-19T13:03:45Z",
+     "state_reason": null,
+     "intent": null,
+     "performed_via_github_app": null
+    },
+    {
+     "id": 39949361416,
+     "node_id": "HRDE_lADOWZVAUs8AAAABqHvP9c8AAAAJTSrhCA",
+     "url": "https://api.github.com/repos/Claniel/PostSafe/issues/events/39949361416",
+     "actor": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     },
+     "event": "head_ref_deleted",
+     "commit_id": null,
+     "created_at": "2026-12-19T13:03:47Z",
+     "performed_via_github_app": null
+    }
+   ]
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/Claniel/PostSafe/issues/3",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "29",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "url": "https://api.github.com/repos/Claniel/PostSafe/issues/3",
+    "repository_url": "https://api.github.com/repos/Claniel/PostSafe",
+    "html_url": "https://github.com/Claniel/PostSafe/pull/3",
+    "id": 7121653749,
+    "node_id": "PR_kwDOWZVAUs8AAAABYRG2og",
+    "number": 3,
+    "title": "Add a Sponsor button",
+    "user": {
+     "login": "Claniel",
+     "id": 63687337,
+     "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/Claniel",
+     "html_url": "https://github.com/Claniel",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-19T12:59:48Z",
+    "updated_at": "2026-12-19T13:03:47Z",
+    "closed_at": "2026-12-19T13:03:45Z",
+    "assignee": null,
+    "author_association": "OWNER",
+    "issue_field_values": [],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+     "url": "https://api.github.com/repos/Claniel/PostSafe/pulls/3",
+     "html_url": "https://github.com/Claniel/PostSafe/pull/3",
+     "merged_at": "2026-12-19T13:03:45Z"
+    },
+    "closed_by": {
+     "login": "Claniel",
+     "id": 63687337,
+     "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/Claniel",
+     "html_url": "https://github.com/Claniel",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "performed_via_github_app": null,
+    "state_reason": null
+   }
+  }
+ ],
+ "result": {
+  "kind": "pull",
+  "title": "Add a Sponsor button",
+  "link": "https://github.com/Claniel/PostSafe/pull/3",
+  "meta": {
+   "repo": "Claniel/PostSafe",
+   "author": "Claniel",
+   "mergedBy": "Claniel",
+   "mergedAt": "2026-12-19T13:03:45Z",
+   "method": "squash",
+   "base": "main",
+   "defaultBranch": "main"
+  },
+  "user": "Claniel",
+  "sections": [
+   {
+    "slug": "pair-extraordinaire",
+    "name": "Pair Extraordinaire",
+    "verdict": "fail",
+    "summary": "This one does not count for Pair Extraordinaire. The red line says why.",
+    "checks": [
+     {
+      "id": "merged",
+      "label": "The pull request is merged",
+      "status": "pass",
+      "detail": "Merged on 2026-12-19."
+     },
+     {
+      "id": "default-branch",
+      "label": "It was merged into the default branch",
+      "status": "pass",
+      "detail": "Merged into main.",
+      "link": "https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/troubleshooting-missing-contributions"
+     },
+     {
+      "id": "public",
+      "label": "The repository is public",
+      "status": "pass",
+      "detail": "Public repository."
+     },
+     {
+      "id": "merge-method",
+      "label": "The merge kept the Co-authored-by trailer",
+      "status": "pass",
+      "detail": "Merged with squash and merge. The trailer is on the commit that reached the base branch.",
+      "link": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github"
+     },
+     {
+      "id": "trailer",
+      "label": "A valid Co-authored-by trailer is on the merged commit",
+      "status": "pass",
+      "detail": "Found Claniel <Claniel@users.noreply.github.com>.",
+      "link": "https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors"
+     },
+     {
+      "id": "linked",
+      "label": "The trailer's email belongs to @Claniel",
+      "status": "pass",
+      "detail": "Claniel@users.noreply.github.com: This is the old style noreply address without the ID. GitHub still links it, but it breaks after a username change, so the ID+username form is safer.",
+      "link": "https://docs.github.com/en/account-and-profile/reference/email-addresses-reference"
+     },
+     {
+      "id": "role",
+      "label": "The badge goes to the co-author",
+      "status": "fail",
+      "detail": "@Claniel wrote the commit and also listed themself as co-author. Pairing needs two different people."
+     },
+     {
+      "id": "delay",
+      "label": "Time to show up",
+      "status": "info",
+      "detail": "Merged 1 day ago. Achievements can take hours or days to appear; GitHub has an open incident about delays.",
+      "link": "https://github.com/orgs/community/discussions/203416"
+     }
+    ]
+   },
+   {
+    "slug": "yolo",
+    "name": "YOLO",
+    "verdict": "pass",
+    "summary": "This merge matches YOLO.",
+    "checks": [
+     {
+      "id": "merged",
+      "label": "The pull request is merged",
+      "status": "pass",
+      "detail": "Merged by @Claniel."
+     },
+     {
+      "id": "no-review",
+      "label": "Merged without a review",
+      "status": "pass",
+      "detail": "No review was submitted before the merge."
+     },
+     {
+      "id": "review-requested",
+      "label": "A review was requested",
+      "status": "info",
+      "detail": "No review was requested. Early on that seemed to be required; since mid 2022 people report getting YOLO without it."
+     },
+     {
+      "id": "merger",
+      "label": "@Claniel merged it",
+      "status": "pass",
+      "detail": "YOLO goes to the person who presses merge."
+     }
+    ]
+   },
+   {
+    "slug": "pull-shark",
+    "name": "Pull Shark",
+    "verdict": "pass",
+    "summary": "This pull request counts toward Pull Shark.",
+    "checks": [
+     {
+      "id": "merged",
+      "label": "The pull request is merged",
+      "status": "pass",
+      "detail": "Merged pull requests count, closed ones do not."
+     },
+     {
+      "id": "opener",
+      "label": "@Claniel opened it",
+      "status": "pass",
+      "detail": "Pull Shark counts pull requests you opened."
+     }
+    ]
+   },
+   {
+    "slug": "quickdraw",
+    "name": "Quickdraw",
+    "verdict": "pass",
+    "summary": "This matches Quickdraw.",
+    "checks": [
+     {
+      "id": "closed",
+      "label": "The pull request is closed",
+      "status": "pass",
+      "detail": "Closed by @Claniel."
+     },
+     {
+      "id": "fast",
+      "label": "Closed within 5 minutes of opening",
+      "status": "pass",
+      "detail": "It was closed 3 min 57 s after it was opened."
+     },
+     {
+      "id": "closer",
+      "label": "@Claniel closed it",
+      "status": "pass",
+      "detail": "Quickdraw goes to the person who closes it."
+     }
+    ]
+   }
+  ]
+ }
+}

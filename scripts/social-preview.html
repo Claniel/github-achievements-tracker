@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; }
+html, body { margin: 0; width: 1280px; height: 640px; overflow: hidden; }
+body { background: #eef2f7; color: #172033; font-family: system-ui, sans-serif; display: grid; grid-template-columns: 640px 1fr; align-items: center; }
+.text { padding: 0 0 0 72px; }
+h1 { font: 800 72px/1 "Bricolage Grotesque", sans-serif; letter-spacing: -0.01em; margin: 0 0 28px; }
+p { font-size: 28px; line-height: 1.35; color: #3c4658; margin: 0 0 34px; max-width: 30ch; }
+.coins { display: flex; gap: 12px; margin-bottom: 30px; }
+.coin { width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 -3px 0 rgba(0,0,0,.18), inset 0 3px 0 rgba(255,255,255,.45); }
+.c0 { background: radial-gradient(circle at 35% 30%, #8ff0a4, #1a7f37 70%); }
+.c1 { background: radial-gradient(circle at 35% 30%, #ffd7c2, #c97a52 70%); }
+.c2 { background: radial-gradient(circle at 35% 30%, #ffffff, #9aa3ad 70%); }
+.c3 { background: radial-gradient(circle at 35% 30%, #fff3b0, #d9a514 70%); }
+.url { font-size: 22px; color: #566176; }
+.card { padding-right: 56px; }
+.card img { width: 100%; display: block; border-radius: 14px; box-shadow: 0 24px 60px rgba(23, 32, 51, 0.28); }
+</style>
+</head>
+<body>
+<div class="text">
+  <h1>GitHub achievements tracker</h1>
+  <p>Real progress toward every badge tier, and why a badge did not show up.</p>
+  <div class="coins"><span class="coin c0"></span><span class="coin c1"></span><span class="coin c2"></span><span class="coin c3"></span></div>
+  <div class="url">github.com/Claniel/github-achievements-tracker</div>
+</div>
+<div class="card"><img src="demo/achievements-dark.svg" alt=""></div>
+</body>
+</html>

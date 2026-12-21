@@ -1,0 +1,62 @@
+name: GitHub Achievements Tracker
+description: Shows your real progress toward every GitHub achievement tier (Pull Shark, Pair Extraordinaire, Galaxy Brain, Starstruck) as a card and table in your profile README.
+author: Claniel
+branding:
+  icon: award
+  color: yellow
+
+inputs:
+  username:
+    description: The GitHub account to track. Defaults to the owner of the repository.
+    required: false
+    default: ${{ github.repository_owner }}
+  token:
+    description: Token for the GitHub API. The workflow's own GITHUB_TOKEN is enough; it only reads public data.
+    required: false
+    default: ${{ github.token }}
+  readme:
+    description: The Markdown file to update, between <!-- ACHIEVEMENTS:START --> and <!-- ACHIEVEMENTS:END -->.
+    required: false
+    default: README.md
+  output-dir:
+    description: Folder for the cards (achievements-dark.svg, achievements-light.svg) and the state file (achievements.json).
+    required: false
+    default: achievements
+  card:
+    description: Write the SVG cards and show them in the README.
+    required: false
+    default: "true"
+  table:
+    description: Show the Markdown progress table in the README.
+    required: false
+    default: "true"
+  commit:
+    description: Commit and push the files when something changed. Set to false to only write them.
+    required: false
+    default: "true"
+  commit-message:
+    description: Message for the commit.
+    required: false
+    default: Update GitHub achievements progress
+  committer-name:
+    description: Name used for the commit.
+    required: false
+    default: github-actions[bot]
+  committer-email:
+    description: Email used for the commit.
+    required: false
+    default: 41898282+github-actions[bot]@users.noreply.github.com
+
+outputs:
+  changed:
+    description: '"true" when the README, the cards or the state file changed.'
+  tiers:
+    description: Number of achievement tiers shown on the profile.
+  total-tiers:
+    description: Number of tiers that can be earned today.
+  json:
+    description: Path of the state file with all counts.
+
+runs:
+  using: node24
+  main: action/index.mjs

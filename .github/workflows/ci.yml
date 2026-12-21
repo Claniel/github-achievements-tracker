@@ -1,0 +1,130 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "41 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm test
+      - name: Public text has no long dashes
+        run: |
+          if grep -rnP "\x{2014}|\x{2013}" --include='*.md' --include='*.html' --include='*.mjs' --include='*.yml' --exclude-dir=node_modules --exclude-dir=fixtures --exclude-dir=fonts .; then
+            echo "Use plain sentences instead of long dashes." && exit 1
+          fi
+
+  cli:
+    name: CLI on Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22, 24]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node cli.mjs --help
+      - name: Report for a real account
+        run: node cli.mjs Claniel --no-color | tee report.txt && grep -q "Pull Shark" report.txt
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Checker on a real pull request (self co-authored, so Pair Extraordinaire must fail)
+        run: |
+          set +e
+          node cli.mjs check https://github.com/Claniel/PostSafe/pull/3 --user Claniel --json > check.json
+          code=$?
+          set -e
+          test "$code" = "2"
+          node -e "const r=require('./check.json'); const p=r.sections.find(s=>s.slug==='pair-extraordinaire'); if(p.verdict!=='fail') process.exit(1); if(r.sections.find(s=>s.slug==='pull-shark').verdict!=='pass') process.exit(1)"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  action-self-test:
+    name: Action self-test (Claniel)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Make a profile README with markers
+        run: |
+          mkdir -p selftest
+          printf '# Hi\n\n<!-- ACHIEVEMENTS:START -->\n<!-- ACHIEVEMENTS:END -->\n\nBye\n' > selftest/README.md
+      - name: Run the Action from this commit
+        id: run
+        uses: ./
+        with:
+          username: Claniel
+          readme: selftest/README.md
+          output-dir: selftest/achievements
+          commit: "false"
+      - name: Check what it wrote
+        env:
+          CHANGED: ${{ steps.run.outputs.changed }}
+          TIERS: ${{ steps.run.outputs.tiers }}
+          TOTAL: ${{ steps.run.outputs.total-tiers }}
+        run: |
+          set -e
+          test "$CHANGED" = "true"
+          test "$TOTAL" = "19"
+          test "$TIERS" -ge 5
+          test -s selftest/achievements/achievements-dark.svg
+          test -s selftest/achievements/achievements-light.svg
+          grep -q '<svg xmlns="http://www.w3.org/2000/svg"' selftest/achievements/achievements-dark.svg
+          grep -q '| \*\*Pull Shark\*\* |' selftest/README.md
+          grep -q 'srcset="achievements/achievements-dark.svg"' selftest/README.md
+          tail -n 1 selftest/README.md | grep -q '^Bye$'
+          node -e "const s=require('./selftest/achievements/achievements.json'); if(!(s.counts.pullShark>=46)) process.exit(1); if(!(s.earned['pull-shark']>=2)) process.exit(1)"
+          cat selftest/README.md
+      - name: Run again, nothing should change
+        id: again
+        uses: ./
+        with:
+          username: Claniel
+          readme: selftest/README.md
+          output-dir: selftest/achievements
+          commit: "false"
+      - name: Second run reports no change
+        env:
+          CHANGED: ${{ steps.again.outputs.changed }}
+        run: test "$CHANGED" = "false"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: self-test-output
+          path: selftest/
+
+  e2e:
+    name: Web page (Playwright, desktop and phone)
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.62.1-noble
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright test
+        env:
+          CI: "true"
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report/

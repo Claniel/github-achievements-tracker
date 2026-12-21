@@ -1,0 +1,47 @@
+{
+  "name": "github-achievements-tracker",
+  "version": "1.0.0",
+  "description": "Track your GitHub achievements: real progress toward every tier of Pull Shark, Pair Extraordinaire, Galaxy Brain and Starstruck, and why a badge did not show up.",
+  "type": "module",
+  "bin": {
+    "github-achievements-tracker": "cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "src",
+    "action",
+    "action.yml"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "build:site": "node scripts/build-site.mjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1"
+  },
+  "keywords": [
+    "github-achievements",
+    "github",
+    "achievements",
+    "badges",
+    "pull-shark",
+    "pair-extraordinaire",
+    "galaxy-brain",
+    "starstruck",
+    "quickdraw",
+    "yolo",
+    "profile-readme",
+    "github-action"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Claniel/github-achievements-tracker.git"
+  },
+  "homepage": "https://claniel.github.io/github-achievements-tracker/",
+  "bugs": "https://github.com/Claniel/github-achievements-tracker/issues",
+  "license": "MIT"
+}
