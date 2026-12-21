@@ -1,0 +1,22 @@
+name: Move the major version tag
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Point vN at this release so `uses: Claniel/github-achievements-tracker@vN` gets it
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          major="${TAG%%.*}"
+          case "$major" in v[0-9]*) ;; *) echo "Not a version tag: $TAG"; exit 0 ;; esac
+          git tag -f "$major" "$TAG"
+          git push -f origin "refs/tags/$major"

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://avatars.githubusercontent.com; font-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>GitHub Achievements Tracker: progress for every badge tier, and why a badge is missing</title>
+<meta name="description" content="Free GitHub achievements tracker. See your real progress toward every tier of Pull Shark, Pair Extraordinaire, Galaxy Brain and Starstruck, and check why a badge did not show up.">
+<link rel="canonical" href="https://claniel.github.io/github-achievements-tracker/">
+<meta name="theme-color" content="#eef2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1420" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GitHub Achievements Tracker">
+<meta property="og:description" content="Your real progress toward every GitHub achievement tier, and a checker that explains why Pair Extraordinaire, YOLO or Quickdraw did not show up.">
+<meta property="og:url" content="https://claniel.github.io/github-achievements-tracker/">
+<meta property="og:image" content="https://claniel.github.io/github-achievements-tracker/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GitHub Achievements Tracker">
+<meta name="twitter:description" content="Real progress toward every GitHub achievement tier, plus a Why didn't I get it? checker.">
+<meta name="twitter:image" content="https://claniel.github.io/github-achievements-tracker/social-preview.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "GitHub Achievements Tracker",
+  "alternateName": "github-achievements-tracker",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web, GitHub Actions, Node.js",
+  "url": "https://claniel.github.io/github-achievements-tracker/",
+  "downloadUrl": "https://github.com/Claniel/github-achievements-tracker",
+  "codeRepository": "https://github.com/Claniel/github-achievements-tracker",
+  "license": "https://opensource.org/licenses/MIT",
+  "description": "Tracks progress toward every GitHub achievement tier (Pull Shark, Pair Extraordinaire, Galaxy Brain, Starstruck, Quickdraw, YOLO, Public Sponsor) and explains why a badge did not show up.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Claniel", "url": "https://github.com/Claniel" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Why is my Pair Extraordinaire badge not showing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The pull request must be merged into the default branch of a public repository, and the commit that lands there must carry a Co-authored-by trailer whose email GitHub links to your account (your ID+username@users.noreply.github.com address works). Squash merges must keep the trailer in the final message. Achievements can also take days to appear." } },
+    { "@type": "Question", "name": "Do answers in GitHub Community count for Galaxy Brain?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Since February 6, 2024 answers in GitHub's own Community forum no longer count toward achievements. Accepted answers in other repositories' Discussions still count." } },
+    { "@type": "Question", "name": "Does Pull Shark count pull requests I did not open?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Pull Shark counts merged pull requests that you opened. Closed pull requests, reviews and merges of other people's work do not count." } },
+    { "@type": "Question", "name": "Why are my GitHub achievements delayed?",
+      "acceptedAnswer": { "@type": "Answer", "text": "GitHub has an open incident about achievements appearing late, sometimes by several days. If every condition is met, waiting is usually the only fix." } }
+  ]
+}
+</script>
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="GitHub Achievements Tracker home">
+    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="var(--gold)"/><circle cx="14" cy="14" r="8" fill="none" stroke="var(--ink)" stroke-width="2" opacity=".35"/><path d="M14 8.5l1.7 3.5 3.8.5-2.8 2.6.7 3.8-3.4-1.8-3.4 1.8.7-3.8-2.8-2.6 3.8-.5z" fill="var(--ink)"/></svg>
+    <span>github-achievements-tracker</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#progress">Progress</a>
+    <a href="#checker">Why didn't I get it?</a>
+    <a href="#action">On your profile</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://github.com/Claniel/github-achievements-tracker">Source</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="progress" aria-labelledby="h1">
+    <h1 id="h1">GitHub achievements tracker</h1>
+    <p class="lede">See how close you are to the next tier of every GitHub achievement, and find out why a badge did not show up.</p>
+
+    <form id="user-form" class="ask" autocomplete="on">
+      <label for="login" class="ask-label">GitHub username</label>
+      <div class="ask-row">
+        <span class="at" aria-hidden="true">@</span>
+        <input id="login" name="user" type="text" inputmode="text" autocapitalize="none" spellcheck="false" placeholder="octocat" required>
+        <button type="submit" id="go">Show progress</button>
+      </div>
+    </form>
+
+    <details class="token" id="token-box">
+      <summary>Add a token (optional)</summary>
+      <div class="token-body">
+        <p>Without a token GitHub allows about 60 requests an hour from your browser, and it does not let anyone count accepted Discussion answers. A token fixes both.</p>
+        <p>Create a <a href="https://github.com/settings/personal-access-tokens/new">fine-grained token</a> with public repository access and no extra permissions. It stays in this browser and is only sent to api.github.com.</p>
+        <label for="token">Token</label>
+        <input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_...">
+        <label class="check"><input id="remember" type="checkbox"> Remember on this device</label>
+        <button type="button" id="forget" class="quiet">Forget token</button>
+      </div>
+    </details>
+
+    <div id="result" class="result" aria-live="polite"></div>
+  </section>
+
+  <section id="checker" class="checker" aria-labelledby="h-checker">
+    <h2 id="h-checker">Why didn't I get it?</h2>
+    <p>Paste a pull request, issue, commit or discussion. The checker goes through what each achievement needs, one condition at a time, and points at the one that failed.</p>
+    <form id="check-form" class="check-form">
+      <div class="field">
+        <label for="check-url">Link</label>
+        <input id="check-url" type="url" placeholder="https://github.com/owner/repo/pull/123" required>
+      </div>
+      <div class="field small">
+        <label for="check-user">Whose badge <span class="opt">(optional)</span></label>
+        <input id="check-user" type="text" autocapitalize="none" spellcheck="false" placeholder="your username">
+      </div>
+      <button type="submit" id="check-go">Check this link</button>
+    </form>
+    <ul class="covers">
+      <li><b>Pair Extraordinaire</b>: merged into the default branch, public repository, a correct Co-authored-by trailer, an email GitHub links to the right account, a merge that kept the trailer, and who the credit goes to.</li>
+      <li><b>YOLO</b>: merged without a review, and by whom.</li>
+      <li><b>Quickdraw</b>: closed within 5 minutes of opening, and by whom.</li>
+      <li><b>Pull Shark</b> and <b>Galaxy Brain</b>: whether this one counts, and for whom.</li>
+    </ul>
+    <div id="check-result" class="check-result" aria-live="polite"></div>
+  </section>
+
+  <section id="action" class="action" aria-labelledby="h-action">
+    <h2 id="h-action">Put your progress on your profile</h2>
+    <p>The GitHub Action reads your real tiers from your profile, draws a card for light and dark mode, and writes a progress table into your profile README. It commits only when something changed.</p>
+    <ol class="steps">
+      <li>
+        <p>Add these two lines where the card should go in <code>README.md</code> of your profile repository (the one named like your username):</p>
+        <pre><code>&lt;!-- ACHIEVEMENTS:START --&gt;
+&lt;!-- ACHIEVEMENTS:END --&gt;</code></pre>
+      </li>
+      <li>
+        <p>Add <code>.github/workflows/achievements.yml</code>:</p>
+        <pre><code>name: Achievements
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: Claniel/github-achievements-tracker@v1</code></pre>
+      </li>
+      <li><p>Run it once from the Actions tab. After that it updates every morning.</p></li>
+    </ol>
+    <figure class="preview">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="demo/achievements-dark.svg">
+        <img src="demo/achievements-light.svg" width="800" alt="Example card made by the Action: one row per achievement with tier dots, a progress bar and the next goal" loading="lazy">
+      </picture>
+      <figcaption>A real card made by the Action.</figcaption>
+    </figure>
+    <h3>In the terminal</h3>
+    <pre><code>npx github:Claniel/github-achievements-tracker octocat
+npx github:Claniel/github-achievements-tracker check https://github.com/owner/repo/pull/123 --user octocat</code></pre>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">Questions people ask</h2>
+
+    <details>
+      <summary>Why is Pair Extraordinaire not showing?</summary>
+      <p>Everything in this list has to be true for the pull request:</p>
+      <ul>
+        <li>It is merged into the repository's default branch.</li>
+        <li>The repository is public (private work only counts if you <a href="https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements">show private contributions</a>).</li>
+        <li>The commit that reaches the default branch ends with a line like <code>Co-authored-by: Name &lt;ID+username@users.noreply.github.com&gt;</code>, spelled exactly like that, after a blank line.</li>
+        <li>The email in that line belongs to the co-author's account: their noreply address with the right ID, or an email they verified.</li>
+        <li>The co-author is a different person from the commit author.</li>
+      </ul>
+      <p>Paste the pull request into the <a href="#checker">checker</a> to see which one failed. GitHub's guide: <a href="https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors">creating a commit with multiple authors</a>.</p>
+    </details>
+
+    <details>
+      <summary>Who gets Pair Extraordinaire, the author or the co-author?</summary>
+      <p>The credit goes to the people named in the <code>Co-authored-by</code> trailer. Reports differ on whether the main author of the commit is counted as well, so if you wrote the code with a friend, the reliable way for both of you is to take turns: each of you opens some pull requests and names the other as co-author.</p>
+    </details>
+
+    <details>
+      <summary>Does squash and merge keep co-authors?</summary>
+      <p>Usually yes. When you squash, GitHub puts the commit messages and any <code>Co-authored-by</code> lines into the message box. If someone edits that box and deletes the lines, the final commit has no co-author and the badge does not count. Rebase and merge and merge commits keep the original commits. The checker shows the merge method and whether the trailer survived. More in <a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github">about merge methods</a>.</p>
+    </details>
+
+    <details>
+      <summary>Why don't my GitHub Community answers count for Galaxy Brain?</summary>
+      <p>On February 6, 2024 GitHub <a href="https://github.com/orgs/community/discussions/106536">turned off achievements in its Community forum</a> because of spam. Answers marked there before that day still count, newer ones do not. Accepted answers in any other repository's Discussions still count.</p>
+    </details>
+
+    <details>
+      <summary>My achievement is delayed. How long does it take?</summary>
+      <p>Usually minutes, but GitHub has an <a href="https://github.com/orgs/community/discussions/203416">open incident about achievements showing up late</a>, sometimes by several days, and about profiles showing different badges when signed in and signed out. If the checker says everything is right, waiting is the fix. Someone in that thread who asked Support was told badges cannot be reissued by hand.</p>
+    </details>
+
+    <details>
+      <summary>Do private contributions count?</summary>
+      <p>They can, if you turn on <b>Private contributions</b> in your contribution settings and keep <b>Show Achievements on my profile</b> on. See <a href="https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements">GitHub's guide</a>. This tool only reads public data, so it cannot count private work. When GitHub shows a higher tier than the public numbers explain, private work is the usual reason.</p>
+    </details>
+
+    <details>
+      <summary>Does Pull Shark count closed or reviewed pull requests?</summary>
+      <p>No. Pull Shark counts merged pull requests that you opened. Closed ones, reviews and merging other people's pull requests do not count. Merging your own pull requests in your own repositories does count.</p>
+    </details>
+
+    <details>
+      <summary>How do YOLO and Quickdraw work?</summary>
+      <p><b>YOLO</b> goes to the person who merges a pull request that had no review. Early reports said a review had to be requested; since mid 2022 people get it without that. <b>Quickdraw</b> is for closing an issue or pull request within 5 minutes of opening it.</p>
+    </details>
+
+    <details>
+      <summary>Why is the web page an estimate?</summary>
+      <p>Your real tiers are only on your profile page, and browsers are not allowed to read github.com pages from another site. So this page counts from the public API and estimates the tiers. The GitHub Action and the command line tool read the profile page and show the real tiers.</p>
+    </details>
+
+    <details>
+      <summary>Is my token safe here?</summary>
+      <p>The page has no server. The token is kept in this browser (only saved if you tick Remember) and is sent only to api.github.com, which the page's security policy enforces. A fine-grained token with public access and no permissions cannot change anything.</p>
+    </details>
+
+    <details>
+      <summary>Can I farm badges with fake pull requests?</summary>
+      <p>Please don't. Fake accounts, scripted pull requests and bought or swapped stars break GitHub's <a href="https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies">Acceptable Use Policies</a>, and GitHub warns that it removes content and suspends accounts for it. Badges mean something because they are earned. This tool is here to explain the rules for real work, not to automate fake work.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="bottom">
+  <p>Open source under the MIT license. Not affiliated with GitHub. Thresholds come from the community lists and real profiles; GitHub does not publish them.</p>
+  <p><a href="https://github.com/Claniel/github-achievements-tracker">Source on GitHub</a> <a href="https://github.com/Claniel/github-achievements-tracker/issues">Report a wrong count</a></p>
+</footer>
+</body>
+</html>

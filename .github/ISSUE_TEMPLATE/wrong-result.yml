@@ -1,0 +1,33 @@
+name: Wrong count or wrong verdict
+description: The tracker and your GitHub profile disagree.
+labels: [accuracy]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks! Cases where the tool and GitHub disagree are the most useful reports. Please only share public links.
+  - type: dropdown
+    id: badge
+    attributes:
+      label: Achievement
+      options: [Pull Shark, Pair Extraordinaire, Galaxy Brain, Starstruck, Quickdraw, YOLO, Public Sponsor, Other]
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link you checked (pull request, issue, commit or discussion)
+  - type: input
+    id: user
+    attributes:
+      label: GitHub username
+  - type: textarea
+    id: what
+    attributes:
+      label: What the tool says and what your profile shows
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where you saw it
+      options: [Web page, GitHub Action, Command line]

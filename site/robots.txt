@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://claniel.github.io/github-achievements-tracker/sitemap.xml

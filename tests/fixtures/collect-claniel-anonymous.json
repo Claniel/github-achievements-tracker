@@ -1,0 +1,1886 @@
+{
+ "recordedAt": "2026-12-21",
+ "calls": [
+  {
+   "method": "GET",
+   "url": "https://api.github.com/users/Claniel",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "39",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "login": "Claniel",
+    "id": 63687337,
+    "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Claniel",
+    "html_url": "https://github.com/Claniel",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false,
+    "name": null,
+    "email": null,
+    "hireable": null,
+    "public_repos": 28,
+    "public_gists": 0,
+    "followers": 7,
+    "following": 8,
+    "created_at": "2020-04-15T01:04:53Z",
+    "updated_at": "2026-12-21T12:23:38Z"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/search/issues?q=type%3Apr+author%3AClaniel+is%3Amerged+is%3Apublic&per_page=1",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "search",
+    "x-ratelimit-remaining": "9",
+    "x-ratelimit-limit": "10",
+    "x-ratelimit-reset": "1797876477",
+    "link": "<https://api.github.com/search/issues?q=type%3Apr+author%3AClaniel+is%3Amerged+is%3Apublic&per_page=1&page=2>; rel=\"next\", <https://api.github.com/search/issues?q=type%3Apr+author%3AClaniel+is%3Amerged+is%3Apublic&per_page=1&page=46>; rel=\"last\"",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "total_count": 46,
+    "incomplete_results": false,
+    "items": [
+     {
+      "url": "https://api.github.com/repos/Claniel/try-hard/issues/1",
+      "html_url": "https://github.com/Claniel/try-hard/pull/1",
+      "number": 1,
+      "title": "Draw the progress column with small bars",
+      "state": "closed",
+      "created_at": "2026-12-21T17:29:29Z",
+      "closed_at": "2026-12-21T17:30:45Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/try-hard/pulls/1",
+       "html_url": "https://github.com/Claniel/try-hard/pull/1",
+       "merged_at": "2026-12-21T17:30:45Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     }
+    ],
+    "search_type": "lexical"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/users/Claniel/repos?type=owner&per_page=100",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "38",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": [
+    {
+     "full_name": "Claniel/anki",
+     "name": "anki",
+     "html_url": "https://github.com/Claniel/anki",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/BaseSafe",
+     "name": "BaseSafe",
+     "html_url": "https://github.com/Claniel/BaseSafe",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/cake_wallet",
+     "name": "cake_wallet",
+     "html_url": "https://github.com/Claniel/cake_wallet",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/chibi-desktop-assistant",
+     "name": "chibi-desktop-assistant",
+     "html_url": "https://github.com/Claniel/chibi-desktop-assistant",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 2
+    },
+    {
+     "full_name": "Claniel/Claniel",
+     "name": "Claniel",
+     "html_url": "https://github.com/Claniel/Claniel",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/ClearFiles",
+     "name": "ClearFiles",
+     "html_url": "https://github.com/Claniel/ClearFiles",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/core",
+     "name": "core",
+     "html_url": "https://github.com/Claniel/core",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/draco",
+     "name": "draco",
+     "html_url": "https://github.com/Claniel/draco",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/fixhunt",
+     "name": "fixhunt",
+     "html_url": "https://github.com/Claniel/fixhunt",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/ImageGlass",
+     "name": "ImageGlass",
+     "html_url": "https://github.com/Claniel/ImageGlass",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/Jobs",
+     "name": "Jobs",
+     "html_url": "https://github.com/Claniel/Jobs",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/lawnchair",
+     "name": "lawnchair",
+     "html_url": "https://github.com/Claniel/lawnchair",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/Maestro",
+     "name": "Maestro",
+     "html_url": "https://github.com/Claniel/Maestro",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/markor",
+     "name": "markor",
+     "html_url": "https://github.com/Claniel/markor",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/mas",
+     "name": "mas",
+     "html_url": "https://github.com/Claniel/mas",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/PostSafe",
+     "name": "PostSafe",
+     "html_url": "https://github.com/Claniel/PostSafe",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 2
+    },
+    {
+     "full_name": "Claniel/ProtocolLib",
+     "name": "ProtocolLib",
+     "html_url": "https://github.com/Claniel/ProtocolLib",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/select2",
+     "name": "select2",
+     "html_url": "https://github.com/Claniel/select2",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/SkinsRestorer",
+     "name": "SkinsRestorer",
+     "html_url": "https://github.com/Claniel/SkinsRestorer",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/StealthPixAI",
+     "name": "StealthPixAI",
+     "html_url": "https://github.com/Claniel/StealthPixAI",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 2
+    },
+    {
+     "full_name": "Claniel/sway",
+     "name": "sway",
+     "html_url": "https://github.com/Claniel/sway",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/system-design-mastery",
+     "name": "system-design-mastery",
+     "html_url": "https://github.com/Claniel/system-design-mastery",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/Terracipher",
+     "name": "Terracipher",
+     "html_url": "https://github.com/Claniel/Terracipher",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/try-hard",
+     "name": "try-hard",
+     "html_url": "https://github.com/Claniel/try-hard",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 1
+    },
+    {
+     "full_name": "Claniel/twinkle-tray",
+     "name": "twinkle-tray",
+     "html_url": "https://github.com/Claniel/twinkle-tray",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/ungoogled-chromium",
+     "name": "ungoogled-chromium",
+     "html_url": "https://github.com/Claniel/ungoogled-chromium",
+     "fork": true,
+     "private": false,
+     "stargazers_count": 0
+    },
+    {
+     "full_name": "Claniel/Unmasked",
+     "name": "Unmasked",
+     "html_url": "https://github.com/Claniel/Unmasked",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 1
+    },
+    {
+     "full_name": "Claniel/Vidwright",
+     "name": "Vidwright",
+     "html_url": "https://github.com/Claniel/Vidwright",
+     "fork": false,
+     "private": false,
+     "stargazers_count": 0
+    }
+   ]
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/search/commits?q=%22Claniel%40users.noreply.github.com%22&per_page=100&sort=committer-date&order=desc",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "search",
+    "x-ratelimit-remaining": "7",
+    "x-ratelimit-limit": "10",
+    "x-ratelimit-reset": "1797876421",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "total_count": 2,
+    "incomplete_results": false,
+    "items": [
+     {
+      "sha": "ff9370144e8bbeea20dc61dad02d812161ae1154",
+      "html_url": "https://github.com/friend-of-claniel/new-year-countdown/commit/ff9370144e8bbeea20dc61dad02d812161ae1154",
+      "commit": {
+       "message": "Add New Year countdown page\n\nAdd index.html with a live countdown (days, hours, minutes, seconds)\nto January 1 and describe the page in the README.\n\nCo-authored-by: Claniel <63687337+Claniel@users.noreply.github.com>",
+       "author": {
+        "date": "2026-12-21T19:18:06.000+02:00",
+        "name": "friend-of-claniel",
+        "email": "tsvetelinrt@gmail.com"
+       }
+      },
+      "author": null,
+      "repository": {
+       "full_name": "friend-of-claniel/new-year-countdown",
+       "fork": false,
+       "private": false,
+       "html_url": "https://github.com/friend-of-claniel/new-year-countdown"
+      }
+     },
+     {
+      "sha": "af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+      "html_url": "https://github.com/Claniel/PostSafe/commit/af31a68d95c60a25c97dc11d161c764b1e0ab6c0",
+      "commit": {
+       "message": "Add a Sponsor button (#3)\n\nCo-authored-by: Claniel <Claniel@users.noreply.github.com>",
+       "author": {
+        "date": "2026-12-19T15:03:45.000+02:00",
+        "name": "Claniel",
+        "email": "63687337+Claniel@users.noreply.github.com"
+       }
+      },
+      "author": {
+       "login": "Claniel",
+       "id": 63687337
+      },
+      "repository": {
+       "full_name": "Claniel/PostSafe",
+       "fork": false,
+       "private": false,
+       "html_url": "https://github.com/Claniel/PostSafe"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/friend-of-claniel/new-year-countdown/commits/ff9370144e8bbeea20dc61dad02d812161ae1154/pulls",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "37",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": [
+    {
+     "url": "https://api.github.com/repos/friend-of-claniel/new-year-countdown/pulls/1",
+     "id": 5957111473,
+     "node_id": "PR_kwDOWcM3dc8AAAABYxJOsQ",
+     "html_url": "https://github.com/friend-of-claniel/new-year-countdown/pull/1",
+     "number": 1,
+     "state": "closed",
+     "locked": false,
+     "title": "Add New Year countdown page",
+     "user": {
+      "login": "friend-of-claniel",
+      "id": 125601948,
+      "node_id": "U_kgDOB3yInA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125601948?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/friend-of-claniel",
+      "html_url": "https://github.com/friend-of-claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     },
+     "created_at": "2026-12-21T17:18:14Z",
+     "updated_at": "2026-12-21T17:18:20Z",
+     "closed_at": "2026-12-21T17:18:20Z",
+     "merged_at": "2026-12-21T17:18:20Z",
+     "merge_commit_sha": "835bcf2329262c237fc1d45c368015445bf66780",
+     "assignees": [],
+     "requested_reviewers": [],
+     "requested_teams": [],
+     "labels": [],
+     "milestone": null,
+     "draft": false,
+     "head": {
+      "label": "friend-of-claniel:countdown",
+      "ref": "countdown",
+      "sha": "ff9370144e8bbeea20dc61dad02d812161ae1154",
+      "user": {
+       "login": "friend-of-claniel",
+       "id": 125601948,
+       "node_id": "U_kgDOB3yInA",
+       "avatar_url": "https://avatars.githubusercontent.com/u/125601948?v=4",
+       "gravatar_id": "",
+       "url": "https://api.github.com/users/friend-of-claniel",
+       "html_url": "https://github.com/friend-of-claniel",
+       "type": "User",
+       "user_view_type": "public",
+       "site_admin": false
+      },
+      "repo": {
+       "id": 1505965941,
+       "node_id": "R_kgDOWcM3dQ",
+       "name": "new-year-countdown",
+       "full_name": "friend-of-claniel/new-year-countdown",
+       "private": false,
+       "owner": {
+        "login": "friend-of-claniel",
+        "id": 125601948,
+        "node_id": "U_kgDOB3yInA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/125601948?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/friend-of-claniel",
+        "html_url": "https://github.com/friend-of-claniel",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+       },
+       "html_url": "https://github.com/friend-of-claniel/new-year-countdown",
+       "fork": false,
+       "url": "https://api.github.com/repos/friend-of-claniel/new-year-countdown",
+       "created_at": "2026-12-21T17:17:22Z",
+       "updated_at": "2026-12-21T17:18:26Z",
+       "pushed_at": "2026-12-21T17:18:20Z",
+       "size": 0,
+       "stargazers_count": 0,
+       "watchers_count": 0,
+       "language": "HTML",
+       "has_issues": true,
+       "has_projects": true,
+       "has_downloads": false,
+       "has_wiki": true,
+       "has_pages": true,
+       "has_discussions": false,
+       "forks_count": 0,
+       "archived": false,
+       "disabled": false,
+       "open_issues_count": 0,
+       "license": null,
+       "allow_forking": true,
+       "is_template": false,
+       "web_commit_signoff_required": false,
+       "has_pull_requests": true,
+       "pull_request_creation_policy": "all",
+       "topics": [],
+       "visibility": "public",
+       "forks": 0,
+       "open_issues": 0,
+       "watchers": 0,
+       "default_branch": "main"
+      }
+     },
+     "base": {
+      "label": "friend-of-claniel:main",
+      "ref": "main",
+      "sha": "35496d508934038f18753fe1a1a718492ce5fe0f",
+      "user": {
+       "login": "friend-of-claniel",
+       "id": 125601948,
+       "node_id": "U_kgDOB3yInA",
+       "avatar_url": "https://avatars.githubusercontent.com/u/125601948?v=4",
+       "gravatar_id": "",
+       "url": "https://api.github.com/users/friend-of-claniel",
+       "html_url": "https://github.com/friend-of-claniel",
+       "type": "User",
+       "user_view_type": "public",
+       "site_admin": false
+      },
+      "repo": {
+       "id": 1505965941,
+       "node_id": "R_kgDOWcM3dQ",
+       "name": "new-year-countdown",
+       "full_name": "friend-of-claniel/new-year-countdown",
+       "private": false,
+       "owner": {
+        "login": "friend-of-claniel",
+        "id": 125601948,
+        "node_id": "U_kgDOB3yInA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/125601948?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/friend-of-claniel",
+        "html_url": "https://github.com/friend-of-claniel",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+       },
+       "html_url": "https://github.com/friend-of-claniel/new-year-countdown",
+       "fork": false,
+       "url": "https://api.github.com/repos/friend-of-claniel/new-year-countdown",
+       "created_at": "2026-12-21T17:17:22Z",
+       "updated_at": "2026-12-21T17:18:26Z",
+       "pushed_at": "2026-12-21T17:18:20Z",
+       "size": 0,
+       "stargazers_count": 0,
+       "watchers_count": 0,
+       "language": "HTML",
+       "has_issues": true,
+       "has_projects": true,
+       "has_downloads": false,
+       "has_wiki": true,
+       "has_pages": true,
+       "has_discussions": false,
+       "forks_count": 0,
+       "archived": false,
+       "disabled": false,
+       "open_issues_count": 0,
+       "license": null,
+       "allow_forking": true,
+       "is_template": false,
+       "web_commit_signoff_required": false,
+       "has_pull_requests": true,
+       "pull_request_creation_policy": "all",
+       "topics": [],
+       "visibility": "public",
+       "forks": 0,
+       "open_issues": 0,
+       "watchers": 0,
+       "default_branch": "main"
+      }
+     },
+     "author_association": "OWNER",
+     "auto_merge": null,
+     "assignee": null,
+     "active_lock_reason": null
+    }
+   ]
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/search/issues?q=author%3AClaniel+is%3Aclosed+is%3Apublic&per_page=100&sort=created&order=desc",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "search",
+    "x-ratelimit-remaining": "8",
+    "x-ratelimit-limit": "10",
+    "x-ratelimit-reset": "1797876477",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "total_count": 50,
+    "incomplete_results": false,
+    "items": [
+     {
+      "url": "https://api.github.com/repos/Claniel/try-hard/issues/1",
+      "html_url": "https://github.com/Claniel/try-hard/pull/1",
+      "number": 1,
+      "title": "Draw the progress column with small bars",
+      "state": "closed",
+      "created_at": "2026-12-21T17:29:29Z",
+      "closed_at": "2026-12-21T17:30:45Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/try-hard/pulls/1",
+       "html_url": "https://github.com/Claniel/try-hard/pull/1",
+       "merged_at": "2026-12-21T17:30:45Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/ClearFiles/issues/4",
+      "html_url": "https://github.com/Claniel/ClearFiles/pull/4",
+      "number": 4,
+      "title": "Back returns to where you came from",
+      "state": "closed",
+      "created_at": "2026-12-21T15:48:23Z",
+      "closed_at": "2026-12-21T16:08:09Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/ClearFiles/pulls/4",
+       "html_url": "https://github.com/Claniel/ClearFiles/pull/4",
+       "merged_at": "2026-12-21T16:08:09Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/ClearFiles/issues/3",
+      "html_url": "https://github.com/Claniel/ClearFiles/pull/3",
+      "number": 3,
+      "title": "Clear Files 0.2.0: background jobs, ZIP, PDF passwords, recent files",
+      "state": "closed",
+      "created_at": "2026-12-21T14:46:14Z",
+      "closed_at": "2026-12-21T15:22:30Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/ClearFiles/pulls/3",
+       "html_url": "https://github.com/Claniel/ClearFiles/pull/3",
+       "merged_at": "2026-12-21T15:22:30Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/ClearFiles/issues/2",
+      "html_url": "https://github.com/Claniel/ClearFiles/pull/2",
+      "number": 2,
+      "title": "Bulgarian translation",
+      "state": "closed",
+      "created_at": "2026-12-21T14:05:42Z",
+      "closed_at": "2026-12-21T14:12:08Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/ClearFiles/pulls/2",
+       "html_url": "https://github.com/Claniel/ClearFiles/pull/2",
+       "merged_at": "2026-12-21T14:12:08Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/14",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/14",
+      "number": 14,
+      "title": "Ask again when an answer is cut off half way",
+      "state": "closed",
+      "created_at": "2026-12-21T13:53:20Z",
+      "closed_at": "2026-12-21T13:54:20Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/14",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/14",
+       "merged_at": "2026-12-21T13:54:20Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/13",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/13",
+      "number": 13,
+      "title": "Add the projects people starred to the following walk",
+      "state": "closed",
+      "created_at": "2026-12-21T13:48:14Z",
+      "closed_at": "2026-12-21T13:49:30Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/13",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/13",
+       "merged_at": "2026-12-21T13:49:30Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/12",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/12",
+      "number": 12,
+      "title": "Find projects by walking who follows whom",
+      "state": "closed",
+      "created_at": "2026-12-21T13:33:00Z",
+      "closed_at": "2026-12-21T13:34:16Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/12",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/12",
+       "merged_at": "2026-12-21T13:34:16Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/ClearFiles/issues/1",
+      "html_url": "https://github.com/Claniel/ClearFiles/pull/1",
+      "number": 1,
+      "title": "Clear Files 0.1.0: the app",
+      "state": "closed",
+      "created_at": "2026-12-21T13:16:39Z",
+      "closed_at": "2026-12-21T13:57:31Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/ClearFiles/pulls/1",
+       "html_url": "https://github.com/Claniel/ClearFiles/pull/1",
+       "merged_at": "2026-12-21T13:57:31Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/d2phap/ImageGlass/issues/2537",
+      "html_url": "https://github.com/d2phap/ImageGlass/pull/2537",
+      "number": 2537,
+      "title": "Clear the last opened tool when the Crop tool closes after saving",
+      "state": "closed",
+      "created_at": "2026-12-21T12:37:17Z",
+      "closed_at": "2026-12-21T14:21:18Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/d2phap/ImageGlass/pulls/2537",
+       "html_url": "https://github.com/d2phap/ImageGlass/pull/2537",
+       "merged_at": "2026-12-21T14:21:18Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/d2phap/ImageGlass/issues/2536",
+      "html_url": "https://github.com/d2phap/ImageGlass/pull/2536",
+      "number": 2536,
+      "title": "Expand environment variables in image editing app paths",
+      "state": "closed",
+      "created_at": "2026-12-21T12:37:16Z",
+      "closed_at": "2026-12-21T14:21:35Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/d2phap/ImageGlass/pulls/2536",
+       "html_url": "https://github.com/d2phap/ImageGlass/pull/2536",
+       "merged_at": "2026-12-21T14:21:35Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Claniel/issues/1",
+      "html_url": "https://github.com/Claniel/Claniel/pull/1",
+      "number": 1,
+      "title": "Add a banner to the profile",
+      "state": "closed",
+      "created_at": "2026-12-21T11:52:48Z",
+      "closed_at": "2026-12-21T11:57:44Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Claniel/pulls/1",
+       "html_url": "https://github.com/Claniel/Claniel/pull/1",
+       "merged_at": "2026-12-21T11:57:44Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/11",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/11",
+      "number": 11,
+      "title": "Stop two report runs in a row from conflicting",
+      "state": "closed",
+      "created_at": "2026-12-21T11:33:08Z",
+      "closed_at": "2026-12-21T11:34:08Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/11",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/11",
+       "merged_at": "2026-12-21T11:34:08Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/10",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/10",
+      "number": 10,
+      "title": "Leave the --!> comment end out of policy quotes",
+      "state": "closed",
+      "created_at": "2026-12-21T11:18:32Z",
+      "closed_at": "2026-12-21T11:19:32Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/10",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/10",
+       "merged_at": "2026-12-21T11:19:32Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/9",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/9",
+      "number": 9,
+      "title": "Add a popular preset that searches GitHub every day",
+      "state": "closed",
+      "created_at": "2026-12-21T11:16:16Z",
+      "closed_at": "2026-12-21T11:17:21Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/9",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/9",
+       "merged_at": "2026-12-21T11:17:21Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/8",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/8",
+      "number": 8,
+      "title": "Let --search be given more than once",
+      "state": "closed",
+      "created_at": "2026-12-21T10:11:09Z",
+      "closed_at": "2026-12-21T10:12:11Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/8",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/8",
+       "merged_at": "2026-12-21T10:12:11Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/7",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/7",
+      "number": 7,
+      "title": "Read bold words and \"not authorized\" in AI policies",
+      "state": "closed",
+      "created_at": "2026-12-21T05:20:29Z",
+      "closed_at": "2026-12-21T05:21:32Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/7",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/7",
+       "merged_at": "2026-12-21T05:21:32Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/6",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/6",
+      "number": 6,
+      "title": "Find projects through the contributors of a project",
+      "state": "closed",
+      "created_at": "2026-12-20T21:11:31Z",
+      "closed_at": "2026-12-20T21:12:14Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/6",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/6",
+       "merged_at": "2026-12-20T21:12:14Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/5",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/5",
+      "number": 5,
+      "title": "Count a claim the reporter makes in the issue itself",
+      "state": "closed",
+      "created_at": "2026-12-20T16:20:48Z",
+      "closed_at": "2026-12-20T16:21:21Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/5",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/5",
+       "merged_at": "2026-12-20T16:21:21Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/SkinsRestorer/SkinsRestorer/issues/2185",
+      "html_url": "https://github.com/SkinsRestorer/SkinsRestorer/pull/2185",
+      "number": 2185,
+      "title": "fix(command): stop /skin favourite claiming success when favourites are off",
+      "state": "closed",
+      "created_at": "2026-12-20T16:09:13Z",
+      "closed_at": "2026-12-20T17:45:34Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/SkinsRestorer/SkinsRestorer/pulls/2185",
+       "html_url": "https://github.com/SkinsRestorer/SkinsRestorer/pull/2185",
+       "merged_at": "2026-12-20T17:45:34Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/4",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/4",
+      "number": 4,
+      "title": "Catch more ways people claim an issue",
+      "state": "closed",
+      "created_at": "2026-12-20T15:31:48Z",
+      "closed_at": "2026-12-20T15:32:22Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/4",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/4",
+       "merged_at": "2026-12-20T15:32:22Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/3",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/3",
+      "number": 3,
+      "title": "Skip projects that take no outside pull requests",
+      "state": "closed",
+      "created_at": "2026-12-20T15:27:10Z",
+      "closed_at": "2026-12-20T15:28:29Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/3",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/3",
+       "merged_at": "2026-12-20T15:28:29Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/2",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/2",
+      "number": 2,
+      "title": "Mark issues that a commit mentions as maybe fixed",
+      "state": "closed",
+      "created_at": "2026-12-20T13:11:28Z",
+      "closed_at": "2026-12-20T13:12:54Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/2",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/2",
+       "merged_at": "2026-12-20T13:12:54Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/1",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/1",
+      "number": 1,
+      "title": "Publish to PyPI with trusted publishing",
+      "state": "closed",
+      "created_at": "2026-12-20T10:39:50Z",
+      "closed_at": "2026-12-20T10:39:55Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/1",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/1",
+       "merged_at": "2026-12-20T10:39:55Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/dmulloy2/ProtocolLib/issues/3708",
+      "html_url": "https://github.com/dmulloy2/ProtocolLib/pull/3708",
+      "number": 3708,
+      "title": "Skip injection for channels without the Minecraft codec",
+      "state": "closed",
+      "created_at": "2026-12-20T08:23:07Z",
+      "closed_at": "2026-12-20T14:40:57Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/dmulloy2/ProtocolLib/pulls/3708",
+       "html_url": "https://github.com/dmulloy2/ProtocolLib/pull/3708",
+       "merged_at": "2026-12-20T14:40:57Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Unmasked/issues/7",
+      "html_url": "https://github.com/Claniel/Unmasked/pull/7",
+      "number": 7,
+      "title": "Center the phone screenshot in the README",
+      "state": "closed",
+      "created_at": "2026-12-20T07:49:34Z",
+      "closed_at": "2026-12-20T07:49:36Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Unmasked/pulls/7",
+       "html_url": "https://github.com/Claniel/Unmasked/pull/7",
+       "merged_at": "2026-12-20T07:49:36Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Unmasked/issues/6",
+      "html_url": "https://github.com/Claniel/Unmasked/pull/6",
+      "number": 6,
+      "title": "Fix YouTube stopping after a minute, start paused there",
+      "state": "closed",
+      "created_at": "2026-12-20T07:29:54Z",
+      "closed_at": "2026-12-20T07:32:33Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Unmasked/pulls/6",
+       "html_url": "https://github.com/Claniel/Unmasked/pull/6",
+       "merged_at": "2026-12-20T07:32:33Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Unmasked/issues/5",
+      "html_url": "https://github.com/Claniel/Unmasked/pull/5",
+      "number": 5,
+      "title": "Center the Shield screenshot in the README",
+      "state": "closed",
+      "created_at": "2026-12-20T07:16:49Z",
+      "closed_at": "2026-12-20T07:16:51Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Unmasked/pulls/5",
+       "html_url": "https://github.com/Claniel/Unmasked/pull/5",
+       "merged_at": "2026-12-20T07:16:51Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Unmasked/issues/4",
+      "html_url": "https://github.com/Claniel/Unmasked/pull/4",
+      "number": 4,
+      "title": "Recognise VPNs and show what the Shield hides",
+      "state": "closed",
+      "created_at": "2026-12-20T06:58:29Z",
+      "closed_at": "2026-12-20T07:01:30Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Unmasked/pulls/4",
+       "html_url": "https://github.com/Claniel/Unmasked/pull/4",
+       "merged_at": "2026-12-20T07:01:30Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Unmasked/issues/3",
+      "html_url": "https://github.com/Claniel/Unmasked/pull/3",
+      "number": 3,
+      "title": "Give the Shield popup a modern look",
+      "state": "closed",
+      "created_at": "2026-12-20T06:42:28Z",
+      "closed_at": "2026-12-20T06:45:12Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Unmasked/pulls/3",
+       "html_url": "https://github.com/Claniel/Unmasked/pull/3",
+       "merged_at": "2026-12-20T06:45:12Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Unmasked/issues/2",
+      "html_url": "https://github.com/Claniel/Unmasked/pull/2",
+      "number": 2,
+      "title": "Add Unmasked Shield, a browser extension that stops fingerprinting",
+      "state": "closed",
+      "created_at": "2026-12-20T06:12:07Z",
+      "closed_at": "2026-12-20T06:21:41Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Unmasked/pulls/2",
+       "html_url": "https://github.com/Claniel/Unmasked/pull/2",
+       "merged_at": "2026-12-20T06:21:41Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Terracipher/issues/3",
+      "html_url": "https://github.com/Claniel/Terracipher/pull/3",
+      "number": 3,
+      "title": "Publish to npm, with a command line tool",
+      "state": "closed",
+      "created_at": "2026-12-20T05:16:38Z",
+      "closed_at": "2026-12-20T05:24:29Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Terracipher/pulls/3",
+       "html_url": "https://github.com/Claniel/Terracipher/pull/3",
+       "merged_at": "2026-12-20T05:24:29Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Vidwright/issues/2",
+      "html_url": "https://github.com/Claniel/Vidwright/pull/2",
+      "number": 2,
+      "title": "Publish to PyPI with trusted publishing",
+      "state": "closed",
+      "created_at": "2026-12-20T05:16:36Z",
+      "closed_at": "2026-12-20T05:24:25Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Vidwright/pulls/2",
+       "html_url": "https://github.com/Claniel/Vidwright/pull/2",
+       "merged_at": "2026-12-20T05:24:25Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Terracipher/issues/2",
+      "html_url": "https://github.com/Claniel/Terracipher/pull/2",
+      "number": 2,
+      "title": "Add a social preview image",
+      "state": "closed",
+      "created_at": "2026-12-20T04:57:53Z",
+      "closed_at": "2026-12-20T04:57:58Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Terracipher/pulls/2",
+       "html_url": "https://github.com/Claniel/Terracipher/pull/2",
+       "merged_at": "2026-12-20T04:57:58Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Vidwright/issues/1",
+      "html_url": "https://github.com/Claniel/Vidwright/pull/1",
+      "number": 1,
+      "title": "Add a social preview image",
+      "state": "closed",
+      "created_at": "2026-12-20T04:57:43Z",
+      "closed_at": "2026-12-20T04:57:49Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Vidwright/pulls/1",
+       "html_url": "https://github.com/Claniel/Vidwright/pull/1",
+       "merged_at": "2026-12-20T04:57:49Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/BaseSafe/issues/1",
+      "html_url": "https://github.com/Claniel/BaseSafe/pull/1",
+      "number": 1,
+      "title": "Add a social preview image",
+      "state": "closed",
+      "created_at": "2026-12-20T04:57:34Z",
+      "closed_at": "2026-12-20T04:57:39Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/BaseSafe/pulls/1",
+       "html_url": "https://github.com/Claniel/BaseSafe/pull/1",
+       "merged_at": "2026-12-20T04:57:39Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Terracipher/issues/1",
+      "html_url": "https://github.com/Claniel/Terracipher/pull/1",
+      "number": 1,
+      "title": "Open shared links in a tab that already shows the site",
+      "state": "closed",
+      "created_at": "2026-12-20T04:33:09Z",
+      "closed_at": "2026-12-20T04:40:04Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Terracipher/pulls/1",
+       "html_url": "https://github.com/Claniel/Terracipher/pull/1",
+       "merged_at": "2026-12-20T04:40:04Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/chibi-desktop-assistant/issues/1",
+      "html_url": "https://github.com/Claniel/chibi-desktop-assistant/pull/1",
+      "number": 1,
+      "title": "Add a Sponsor button",
+      "state": "closed",
+      "created_at": "2026-12-19T13:00:00Z",
+      "closed_at": "2026-12-19T13:03:57Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/chibi-desktop-assistant/pulls/1",
+       "html_url": "https://github.com/Claniel/chibi-desktop-assistant/pull/1",
+       "merged_at": "2026-12-19T13:03:57Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/Unmasked/issues/1",
+      "html_url": "https://github.com/Claniel/Unmasked/pull/1",
+      "number": 1,
+      "title": "Add a Sponsor button",
+      "state": "closed",
+      "created_at": "2026-12-19T12:59:52Z",
+      "closed_at": "2026-12-19T13:03:53Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/Unmasked/pulls/1",
+       "html_url": "https://github.com/Claniel/Unmasked/pull/1",
+       "merged_at": "2026-12-19T13:03:53Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/StealthPixAI/issues/3",
+      "html_url": "https://github.com/Claniel/StealthPixAI/pull/3",
+      "number": 3,
+      "title": "Add a Sponsor button",
+      "state": "closed",
+      "created_at": "2026-12-19T12:59:50Z",
+      "closed_at": "2026-12-19T13:03:50Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/StealthPixAI/pulls/3",
+       "html_url": "https://github.com/Claniel/StealthPixAI/pull/3",
+       "merged_at": "2026-12-19T13:03:50Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/PostSafe/issues/3",
+      "html_url": "https://github.com/Claniel/PostSafe/pull/3",
+      "number": 3,
+      "title": "Add a Sponsor button",
+      "state": "closed",
+      "created_at": "2026-12-19T12:59:48Z",
+      "closed_at": "2026-12-19T13:03:45Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/PostSafe/pulls/3",
+       "html_url": "https://github.com/Claniel/PostSafe/pull/3",
+       "merged_at": "2026-12-19T13:03:45Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/mannietech15/system-design-mastery/issues/221",
+      "html_url": "https://github.com/mannietech15/system-design-mastery/pull/221",
+      "number": 221,
+      "title": "Ch 15: set() refuses keys with the reserved hb: prefix",
+      "state": "closed",
+      "created_at": "2026-12-19T10:25:03Z",
+      "closed_at": "2026-12-19T10:43:52Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/mannietech15/system-design-mastery/pulls/221",
+       "html_url": "https://github.com/mannietech15/system-design-mastery/pull/221",
+       "merged_at": "2026-12-19T10:43:52Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/mannietech15/system-design-mastery/issues/220",
+      "html_url": "https://github.com/mannietech15/system-design-mastery/pull/220",
+      "number": 220,
+      "title": "Ch 27: BufferPool.flush keeps the cache order",
+      "state": "closed",
+      "created_at": "2026-12-19T10:22:51Z",
+      "closed_at": "2026-12-19T11:01:32Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/mannietech15/system-design-mastery/pulls/220",
+       "html_url": "https://github.com/mannietech15/system-design-mastery/pull/220",
+       "merged_at": null
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/mannietech15/system-design-mastery/issues/219",
+      "html_url": "https://github.com/mannietech15/system-design-mastery/pull/219",
+      "number": 219,
+      "title": "Ch 14: withdraw refuses an account that was never opened",
+      "state": "closed",
+      "created_at": "2026-12-19T10:20:29Z",
+      "closed_at": "2026-12-19T10:43:30Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/mannietech15/system-design-mastery/pulls/219",
+       "html_url": "https://github.com/mannietech15/system-design-mastery/pull/219",
+       "merged_at": "2026-12-19T10:43:30Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/mannietech15/system-design-mastery/issues/191",
+      "html_url": "https://github.com/mannietech15/system-design-mastery/pull/191",
+      "number": 191,
+      "title": "Ch 13: store and replay copies of the response",
+      "state": "closed",
+      "created_at": "2026-12-19T09:07:53Z",
+      "closed_at": "2026-12-19T09:17:32Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/mannietech15/system-design-mastery/pulls/191",
+       "html_url": "https://github.com/mannietech15/system-design-mastery/pull/191",
+       "merged_at": "2026-12-19T09:17:31Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/mannietech15/system-design-mastery/issues/190",
+      "html_url": "https://github.com/mannietech15/system-design-mastery/pull/190",
+      "number": 190,
+      "title": "Ch 12: query methods return copies of rows",
+      "state": "closed",
+      "created_at": "2026-12-19T09:05:02Z",
+      "closed_at": "2026-12-19T09:09:21Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/mannietech15/system-design-mastery/pulls/190",
+       "html_url": "https://github.com/mannietech15/system-design-mastery/pull/190",
+       "merged_at": "2026-12-19T09:09:21Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/PostSafe/issues/2",
+      "html_url": "https://github.com/Claniel/PostSafe/pull/2",
+      "number": 2,
+      "title": "Link related projects in the README",
+      "state": "closed",
+      "created_at": "2026-12-19T08:20:57Z",
+      "closed_at": "2026-12-19T08:21:02Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/PostSafe/pulls/2",
+       "html_url": "https://github.com/Claniel/PostSafe/pull/2",
+       "merged_at": "2026-12-19T08:21:02Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/PostSafe/issues/1",
+      "html_url": "https://github.com/Claniel/PostSafe/issues/1",
+      "number": 1,
+      "title": "Link related projects in the README",
+      "state": "closed",
+      "created_at": "2026-12-19T08:20:56Z",
+      "closed_at": "2026-12-19T08:21:03Z",
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/StealthPixAI/issues/2",
+      "html_url": "https://github.com/Claniel/StealthPixAI/pull/2",
+      "number": 2,
+      "title": "Link related projects in the README",
+      "state": "closed",
+      "created_at": "2026-12-19T08:20:44Z",
+      "closed_at": "2026-12-19T08:20:49Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/StealthPixAI/pulls/2",
+       "html_url": "https://github.com/Claniel/StealthPixAI/pull/2",
+       "merged_at": "2026-12-19T08:20:49Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/StealthPixAI/issues/1",
+      "html_url": "https://github.com/Claniel/StealthPixAI/issues/1",
+      "number": 1,
+      "title": "Link related projects in the README",
+      "state": "closed",
+      "created_at": "2026-12-19T08:20:42Z",
+      "closed_at": "2026-12-19T08:20:50Z",
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Zrips/Residence/issues/883",
+      "html_url": "https://github.com/Zrips/Residence/issues/883",
+      "number": 883,
+      "title": "this error shows up in the console how can i fix it ? ",
+      "state": "closed",
+      "created_at": "2022-05-13T19:15:19Z",
+      "closed_at": "2022-07-11T12:29:31Z",
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     }
+    ],
+    "search_type": "lexical"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/search/issues?q=type%3Apr+author%3AClaniel+is%3Amerged+review%3Anone+is%3Apublic&per_page=5",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "search",
+    "x-ratelimit-remaining": "7",
+    "x-ratelimit-limit": "10",
+    "x-ratelimit-reset": "1797876477",
+    "link": "<https://api.github.com/search/issues?q=type%3Apr+author%3AClaniel+is%3Amerged+review%3Anone+is%3Apublic&per_page=5&page=2>; rel=\"next\", <https://api.github.com/search/issues?q=type%3Apr+author%3AClaniel+is%3Amerged+review%3Anone+is%3Apublic&per_page=5&page=9>; rel=\"last\"",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "total_count": 43,
+    "incomplete_results": false,
+    "items": [
+     {
+      "url": "https://api.github.com/repos/Claniel/try-hard/issues/1",
+      "html_url": "https://github.com/Claniel/try-hard/pull/1",
+      "number": 1,
+      "title": "Draw the progress column with small bars",
+      "state": "closed",
+      "created_at": "2026-12-21T17:29:29Z",
+      "closed_at": "2026-12-21T17:30:45Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/try-hard/pulls/1",
+       "html_url": "https://github.com/Claniel/try-hard/pull/1",
+       "merged_at": "2026-12-21T17:30:45Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/ClearFiles/issues/4",
+      "html_url": "https://github.com/Claniel/ClearFiles/pull/4",
+      "number": 4,
+      "title": "Back returns to where you came from",
+      "state": "closed",
+      "created_at": "2026-12-21T15:48:23Z",
+      "closed_at": "2026-12-21T16:08:09Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/ClearFiles/pulls/4",
+       "html_url": "https://github.com/Claniel/ClearFiles/pull/4",
+       "merged_at": "2026-12-21T16:08:09Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/ClearFiles/issues/3",
+      "html_url": "https://github.com/Claniel/ClearFiles/pull/3",
+      "number": 3,
+      "title": "Clear Files 0.2.0: background jobs, ZIP, PDF passwords, recent files",
+      "state": "closed",
+      "created_at": "2026-12-21T14:46:14Z",
+      "closed_at": "2026-12-21T15:22:30Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/ClearFiles/pulls/3",
+       "html_url": "https://github.com/Claniel/ClearFiles/pull/3",
+       "merged_at": "2026-12-21T15:22:30Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/ClearFiles/issues/2",
+      "html_url": "https://github.com/Claniel/ClearFiles/pull/2",
+      "number": 2,
+      "title": "Bulgarian translation",
+      "state": "closed",
+      "created_at": "2026-12-21T14:05:42Z",
+      "closed_at": "2026-12-21T14:12:08Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/ClearFiles/pulls/2",
+       "html_url": "https://github.com/Claniel/ClearFiles/pull/2",
+       "merged_at": "2026-12-21T14:12:08Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     },
+     {
+      "url": "https://api.github.com/repos/Claniel/fixhunt/issues/14",
+      "html_url": "https://github.com/Claniel/fixhunt/pull/14",
+      "number": 14,
+      "title": "Ask again when an answer is cut off half way",
+      "state": "closed",
+      "created_at": "2026-12-21T13:53:20Z",
+      "closed_at": "2026-12-21T13:54:20Z",
+      "pull_request": {
+       "url": "https://api.github.com/repos/Claniel/fixhunt/pulls/14",
+       "html_url": "https://github.com/Claniel/fixhunt/pull/14",
+       "merged_at": "2026-12-21T13:54:20Z"
+      },
+      "user": {
+       "login": "Claniel",
+       "id": 63687337
+      }
+     }
+    ],
+    "search_type": "lexical"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.github.com/repos/Claniel/try-hard/pulls/1",
+   "status": 200,
+   "headers": {
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-remaining": "36",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-reset": "1797879960",
+    "content-type": "application/json; charset=utf-8"
+   },
+   "body": {
+    "url": "https://api.github.com/repos/Claniel/try-hard/pulls/1",
+    "id": 5957302523,
+    "node_id": "PR_kwDOWacyis8AAAABYxU4-w",
+    "html_url": "https://github.com/Claniel/try-hard/pull/1",
+    "number": 1,
+    "state": "closed",
+    "locked": false,
+    "title": "Draw the progress column with small bars",
+    "user": {
+     "login": "Claniel",
+     "id": 63687337,
+     "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/Claniel",
+     "html_url": "https://github.com/Claniel",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "labels": [],
+    "milestone": null,
+    "active_lock_reason": null,
+    "created_at": "2026-12-21T17:29:29Z",
+    "updated_at": "2026-12-21T17:30:47Z",
+    "closed_at": "2026-12-21T17:30:45Z",
+    "merged_at": "2026-12-21T17:30:45Z",
+    "merge_commit_sha": "99dba9f91e37bcf1a2a65dce41d356c62a82d913",
+    "assignee": null,
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "head": {
+     "label": "Claniel:small-progress-bars",
+     "ref": "small-progress-bars",
+     "repo": {
+      "id": 1504129674,
+      "node_id": "R_kgDOWacyig",
+      "name": "try-hard",
+      "full_name": "Claniel/try-hard",
+      "owner": {
+       "login": "Claniel",
+       "id": 63687337,
+       "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+       "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+       "gravatar_id": "",
+       "url": "https://api.github.com/users/Claniel",
+       "html_url": "https://github.com/Claniel",
+       "type": "User",
+       "user_view_type": "public",
+       "site_admin": false
+      },
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "visibility": "public",
+      "is_template": false,
+      "topics": [
+       "github-achievements",
+       "github-actions",
+       "profile",
+       "tracker",
+       "try-hard"
+      ],
+      "forks_count": 0,
+      "forks": 0,
+      "stargazers_count": 1,
+      "watchers_count": 1,
+      "watchers": 1,
+      "open_issues_count": 0,
+      "open_issues": 0,
+      "size": 24,
+      "default_branch": "main",
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "has_pages": false,
+      "has_downloads": false,
+      "has_discussions": false,
+      "has_pull_requests": true,
+      "pushed_at": "2026-12-21T17:31:02Z",
+      "created_at": "2026-12-20T08:15:39Z",
+      "updated_at": "2026-12-20T22:36:16Z",
+      "allow_forking": true,
+      "web_commit_signoff_required": false,
+      "pull_request_creation_policy": "all",
+      "license": {
+       "key": "mit",
+       "name": "MIT License",
+       "url": "https://api.github.com/licenses/mit",
+       "spdx_id": "MIT",
+       "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "url": "https://api.github.com/repos/Claniel/try-hard",
+      "html_url": "https://github.com/Claniel/try-hard"
+     },
+     "sha": "926d73d33d8a6b6c7c639a9af7cc4e9657c2974c",
+     "user": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     }
+    },
+    "base": {
+     "label": "Claniel:main",
+     "ref": "main",
+     "repo": {
+      "id": 1504129674,
+      "node_id": "R_kgDOWacyig",
+      "name": "try-hard",
+      "full_name": "Claniel/try-hard",
+      "owner": {
+       "login": "Claniel",
+       "id": 63687337,
+       "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+       "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+       "gravatar_id": "",
+       "url": "https://api.github.com/users/Claniel",
+       "html_url": "https://github.com/Claniel",
+       "type": "User",
+       "user_view_type": "public",
+       "site_admin": false
+      },
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "visibility": "public",
+      "is_template": false,
+      "topics": [
+       "github-achievements",
+       "github-actions",
+       "profile",
+       "tracker",
+       "try-hard"
+      ],
+      "forks_count": 0,
+      "forks": 0,
+      "stargazers_count": 1,
+      "watchers_count": 1,
+      "watchers": 1,
+      "open_issues_count": 0,
+      "open_issues": 0,
+      "size": 24,
+      "default_branch": "main",
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "has_pages": false,
+      "has_downloads": false,
+      "has_discussions": false,
+      "has_pull_requests": true,
+      "pushed_at": "2026-12-21T17:31:02Z",
+      "created_at": "2026-12-20T08:15:39Z",
+      "updated_at": "2026-12-20T22:36:16Z",
+      "allow_forking": true,
+      "web_commit_signoff_required": false,
+      "pull_request_creation_policy": "all",
+      "license": {
+       "key": "mit",
+       "name": "MIT License",
+       "url": "https://api.github.com/licenses/mit",
+       "spdx_id": "MIT",
+       "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "url": "https://api.github.com/repos/Claniel/try-hard",
+      "html_url": "https://github.com/Claniel/try-hard"
+     },
+     "sha": "30d72e4484c1e19df1e6d8c8a2fd4e1872070c48",
+     "user": {
+      "login": "Claniel",
+      "id": 63687337,
+      "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Claniel",
+      "html_url": "https://github.com/Claniel",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+     }
+    },
+    "author_association": "OWNER",
+    "auto_merge": null,
+    "draft": false,
+    "merged": true,
+    "mergeable": null,
+    "rebaseable": null,
+    "mergeable_state": "unknown",
+    "merged_by": {
+     "login": "Claniel",
+     "id": 63687337,
+     "node_id": "MDQ6VXNlcjYzNjg3MzM3",
+     "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/Claniel",
+     "html_url": "https://github.com/Claniel",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "comments": 0,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 1,
+    "additions": 36,
+    "deletions": 16,
+    "changed_files": 12
+   }
+  }
+ ],
+ "result": {
+  "login": "Claniel",
+  "user": {
+   "login": "Claniel",
+   "id": 63687337,
+   "name": null,
+   "email": null,
+   "created_at": "2020-04-15T01:04:53Z",
+   "avatar_url": "https://avatars.githubusercontent.com/u/63687337?v=4",
+   "type": "User"
+  },
+  "fetchedAt": "2026-12-21T12:00:00.000Z",
+  "counts": {
+   "pullShark": 46,
+   "starstruck": 2,
+   "pair": 1,
+   "quickdraw": "likely",
+   "yolo": "likely",
+   "galaxyBrain": null,
+   "publicSponsor": null
+  },
+  "evidence": {
+   "pullShark": {
+    "publicOnly": true,
+    "link": "https://github.com/search?q=type%3Apr%20author%3AClaniel%20is%3Amerged%20is%3Apublic&type=pullrequests"
+   },
+   "starstruck": {
+    "repo": "Claniel/chibi-desktop-assistant",
+    "link": "https://github.com/Claniel/chibi-desktop-assistant"
+   },
+   "pair": {
+    "count": 1,
+    "verifiedPullRequests": 1,
+    "notChecked": 0,
+    "linkedCommits": 1,
+    "pushedWithoutPullRequest": 0,
+    "possible": 0,
+    "broken": 0,
+    "asAuthor": 1,
+    "samples": [
+     {
+      "repo": "friend-of-claniel/new-year-countdown",
+      "number": 1,
+      "link": "https://github.com/friend-of-claniel/new-year-countdown/pull/1",
+      "mergedAt": "2026-12-21T17:18:20Z"
+     }
+    ]
+   },
+   "quickdraw": {
+    "link": "https://github.com/Claniel/try-hard/pull/1",
+    "title": "Draw the progress column with small bars",
+    "seconds": 76
+   },
+   "yolo": {
+    "link": "https://github.com/Claniel/try-hard/pull/1",
+    "title": "Draw the progress column with small bars"
+   }
+  },
+  "errors": {
+   "galaxyBrain": "Counting accepted answers needs a token (GitHub only offers Discussions through GraphQL).",
+   "publicSponsor": "Reading sponsorships needs a token."
+  },
+  "needsToken": [
+   "galaxyBrain",
+   "publicSponsor"
+  ],
+  "rate": {
+   "core": {
+    "limit": 60,
+    "remaining": 36,
+    "reset": 1797879960000
+   },
+   "search": {
+    "limit": 10,
+    "remaining": 7,
+    "reset": 1797876477000
+   },
+   "graphql": null
+  }
+ }
+}
