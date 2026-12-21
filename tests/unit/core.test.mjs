@@ -201,6 +201,16 @@ test('buildReport without a profile estimates from counts', () => {
   assert.equal(nextStep(row('pair-extraordinaire')), 'Count not available');
 });
 
+test('with the profile known, a missing one time badge is "not yet", not "unknown"', () => {
+  const r = buildReport({ login: 'm', counts: { quickdraw: null, publicSponsor: null }, needsToken: ['galaxyBrain', 'publicSponsor'] }, { starstruck: 4 });
+  const row = (slug) => r.rows.find((x) => x.slug === slug);
+  assert.equal(row('quickdraw').status, 'not-yet');
+  assert.equal(nextStep(row('quickdraw')), 'Close an issue or pull request within 5 minutes of opening it');
+  assert.equal(row('public-sponsor').needsToken, false);
+  assert.equal(nextStep(row('public-sponsor')), 'Sponsor someone in public with GitHub Sponsors');
+  assert.equal(nextStep(row('galaxy-brain')), 'Add a token to count');
+});
+
 test('progress share sits between the previous and the next tier', () => {
   const r = buildReport({ login: 'm', counts: { pullShark: 72 } }, { 'pull-shark': 2 });
   const ps = r.rows[0];
