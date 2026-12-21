@@ -251,10 +251,11 @@ export function buildReport(stats, earned) {
     let status;
     if (maxed) status = 'maxed';
     else if (waiting) status = 'waiting';
-    else if (single) status = raw == null && !tier ? 'unknown' : 'not-yet';
+    else if (single) status = raw == null && !tier && estimated ? 'unknown' : 'not-yet';
     else if (count == null) status = 'unknown';
     else status = 'progress';
-    const needsToken = Boolean(stats?.needsToken?.includes(a.metric));
+    // One time badges are read from the profile when it is available, so no token is needed then.
+    const needsToken = Boolean(stats?.needsToken?.includes(a.metric)) && (!single || estimated);
     return { ...a, count, countTier, shownTier, tier, estimated, maxed, waiting, ahead, next, share, status, needsToken, evidence: stats?.evidence?.[a.metric] || null };
   });
   const tiersDone = rows.reduce((n, r) => n + r.tier, 0);
